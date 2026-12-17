@@ -86,7 +86,7 @@ class P08Tests(unittest.TestCase):
         self.assertEqual((PROJECT / "P08_raw.csv").read_bytes(), (HERE / "P08_raw.csv").read_bytes())
 
     def test_summary_comparison(self):
-        old = read(PROJECT / "Analizör/results/P08_summary.csv")
+        old = read(PROJECT / "Analizor/results/P08_summary.csv")
         new = read(HERE / "P08_summary.csv")
         self.assertEqual((len(old), len(new)), (6, 6))
         by_id = {r["scenario_id"]: r for r in new}
